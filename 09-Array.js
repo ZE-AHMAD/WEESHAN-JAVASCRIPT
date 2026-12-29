@@ -161,40 +161,92 @@
 // console.log(totalSales);
 
 // Restaurant sales report
-const restaurantOrders = [
-  { orderId: 101, customer: "Hamza", amount: 1200, paid: true },
-  { orderId: 102, customer: "Sara", amount: 2500, paid: true },
-  { orderId: 103, customer: "Usman", amount: 1800, paid: false },
-  { orderId: 104, customer: "Ayesha", amount: 3200, paid: true },
-  { orderId: 105, customer: "Bilal", amount: 900, paid: false },
-];
-const paidOrder = restaurantOrders.filter((order) => {
-  return order.paid;
-});
-console.log(paidOrder);
-const totalSale = paidOrder.reduce((runningTotal, Revenue) => {
-  return runningTotal + Revenue.amount;
-}, 0);
-console.log(totalSale);
+// const restaurantOrders = [
+//   { orderId: 101, customer: "Hamza", amount: 1200, paid: true },
+//   { orderId: 102, customer: "Sara", amount: 2500, paid: true },
+//   { orderId: 103, customer: "Usman", amount: 1800, paid: false },
+//   { orderId: 104, customer: "Ayesha", amount: 3200, paid: true },
+//   { orderId: 105, customer: "Bilal", amount: 900, paid: false },
+// ];
+// const paidOrder = restaurantOrders.filter((order) => {
+//   return order.paid;
+// });
+// console.log(paidOrder);
+// const totalSale = paidOrder.reduce((runningTotal, Revenue) => {
+//   return runningTotal + Revenue.amount;
+// }, 0);
+// console.log(totalSale);
 
-//sort
-const marketplaceProducts = [
-  { id: 1, name: "Laptop", price: 85000, rating: 4.5 },
-  { id: 2, name: "Mouse", price: 2500, rating: 4.2 },
-  { id: 3, name: "Monitor", price: 35000, rating: 4.8 },
-  { id: 4, name: "Keyboard", price: 4500, rating: 4.1 },
-  { id: 5, name: "Headphones", price: 6000, rating: 4.7 },
-];
-const lowPrice = [...marketplaceProducts].sort((a, b) => {
-  return a.price - b.price;
-});
-console.log(lowPrice);
-const fromPrice = [...marketplaceProducts].sort((a, b) => {
-  return b.price - a.price;
-});
-console.log(fromPrice);
-const lowRating = [...marketplaceProducts].sort((a, b) => {
-  return b.rating - a.rating;
-});
-console.log(lowRating);
-console.log(marketplaceProducts);
+// //sort
+// const marketplaceProducts = [
+//   { id: 1, name: "Laptop", price: 85000, rating: 4.5 },
+//   { id: 2, name: "Mouse", price: 2500, rating: 4.2 },
+//   { id: 3, name: "Monitor", price: 35000, rating: 4.8 },
+//   { id: 4, name: "Keyboard", price: 4500, rating: 4.1 },
+//   { id: 5, name: "Headphones", price: 6000, rating: 4.7 },
+// ];
+// const lowPrice = [...marketplaceProducts].sort((a, b) => {
+//   return a.price - b.price;
+// });
+// console.log(lowPrice);
+// const fromPrice = [...marketplaceProducts].sort((a, b) => {
+//   return b.price - a.price;
+// });
+// console.log(fromPrice);
+// const lowRating = [...marketplaceProducts].sort((a, b) => {
+//   return b.rating - a.rating;
+// });
+// console.log(lowRating);
+// console.log(marketplaceProducts);
+
+// const subscriptionAccount={
+//   accountId :501,
+//   customerName:'Hamza',
+//   plan:"Basic",
+//   montlyPrice:999,
+//   isActive:true
+// }
+// console.log(subscriptionAccount.customerName)
+// console.log(subscriptionAccount['plan'])
+// subscriptionAccount.plan ='Premium'
+// console.log(subscriptionAccount)
+// subscriptionAccount.montlyPrice=1999
+// console.log(subscriptionAccount)
+// subscriptionAccount.billingCycle='Monthly'
+// console.log(subscriptionAccount)
+// subscriptionAccount.autoRenew=true
+// console.log(subscriptionAccount)
+// delete subscriptionAccount.accountId
+// console.log(subscriptionAccount)
+
+// const customerAccount = {
+//   name: "Ahmad",
+//   email: "ahmad@example.com",
+//   address: {
+//     city: "Lahore",
+//     country: "Pakistan"
+//   },
+//   subscription: {
+//     plan: "Premium",
+//     price: 1999,
+//     active: true
+//   }
+// };
+// console.log(customerAccount.address.city);
+// console.log(customerAccount.subscription.plan);
+
+// const storeDashboard = {
+//   storeName: "ZEHO Store",
+//   owner: {
+//     name: "Ahmad",
+//     country: "Pakistan"
+//   },
+//   products: [
+//     { id: 1, name: "Laptop", price: 85000, inStock: true },
+//     { id: 2, name: "Mouse", price: 2500, inStock: false },
+//     { id: 3, name: "Keyboard", price: 4500, inStock: true }
+//   ]
+// };
+// console.log(storeDashboard.products[0].name)
+// console.log(storeDashboard.products[1].price=3000)
+
