@@ -2271,3 +2271,219 @@ A strong developer is not someone who never sees errors. A strong developer know
 **Do not measure progress by how many pages you finish. Measure it by what you can explain, build and debug without copying.**
 
 *End of Edition 2.0*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// function orderPizza() {
+//     console.log('order Pizza')
+//     pizza='🍕'
+//     console.log('pizza was ordered')
+// }
+// orderPizza()
+// console.log(`Eat ${pizza}`)
+// let pizza
+// function orderPizza() {
+//   console.log("order Pizza");
+//   setTimeout(() => {
+//     pizza = "🍕";
+//     console.log(`${pizza} is ready`)
+//   }, 2000);
+//   console.log("pizza was ordered");
+// }
+// orderPizza();
+// console.log('Call Jani')
+// console.log(`Eat ${pizza}`);
+
+// function orderPizza(callBack) {
+//   setTimeout(() => {
+//     const pizza = "🍕";
+//     callBack(pizza);
+//   }, 2000);
+// }
+// function pizzaReady(pizza) {
+//   console.log(`Eat ${pizza}`);
+// }
+// orderPizza(pizzaReady);
+// console.log(`Call Me`);
+
+// //callback hell
+// function thing1(callback) {
+//   callback();
+// }
+// function thing2(callback) {
+//   callback();
+// }
+// function thing3(callback) {
+//   callback();
+// }
+
+// thing1(() => {
+//   thing2(() => {
+//     thing3();
+//   });
+// });
+
+// const storeData = {
+//   products: [
+//     { id: 1, title: "Keyboard", price: 2500 },
+//     { id: 2, title: "Mouse", price: 1200 },
+//     { id: 3, title: "Monitor", price: 25000 },
+//   ],
+//   total: 3,
+//   skip: 0,
+//   limit: 30,
+// };
+
+// storeData.products.forEach((products) => {
+//   console.log(products.title);
+// });
+
+// const product = storeData.products.map((product) => {
+//   return product.title;
+// });
+// console.log(product);
+
+// const productCards = storeData.products.map((product) => {
+//   return {
+//     productName: product.title,
+//     productPrice: product.price,
+//   };
+// });
+// console.log(productCards);
+
+// async function loadProductNames() {
+//   const response = await fetch("https://dummyjson.com/products");
+//   const data = await response.json();
+//   const name = data.products.map((product) => product.title);
+//   console.log(name);
+// }
+// loadProductNames();
+
+// async function Products() {
+//   const response = await fetch("https://dummyjson.com/products");
+//   if (!response.ok) {
+//     throw new Error(`HTTP ERROR :${response.status}`);
+//   }
+//   const data = await response.json();
+//   // console.log(data)
+//   const productInfo = data.products.map((product) => {
+//     return {
+//       productName: product.title,
+//       productPrice: product.price,
+//       productCategory: product.category,
+//     };
+//   });
+//   console.log(productInfo);
+// }
+// Products();
+
+// const response = await fetch("https://dummyjson.com/products/999999");
+// if (!response.ok) {
+//   throw new Error(`HTTP Error: ${response.status}`);
+// }
+// console.log(response.ok);
+// console.log(response.status);
+
+// async function fetchStoreInventory() {
+//   try {
+//     console.log("Loading products...");
+
+//     const response = await fetch(
+//       "https://dummyjson.com/products"
+//     );
+
+//     if (!response.ok) {
+//       throw new Error(`HTTP Error: ${response.status}`);
+//     }
+
+//     const data = await response.json();
+
+//     console.log(data.products);
+
+//   } catch (error) {
+//     console.log("Something went wrong:", error.message);
+
+//   } finally {
+//     console.log("Request completed");
+//   }
+// }
+
+// fetchStoreInventory();
+
+// async function loadProduct() {
+//   let isLoading = true;
+//   let products = [];
+//   let errorMessage = null;
+//   console.log("loading product...");
+//   try {
+//     const response = await fetch("https://dummyjson.com/products");
+//     if (!response.ok) {
+//       throw new Error(`HTTPS ERROR : ${response.status}`);
+//     }
+//     const data = response.json();
+//     products = data.products;
+//   } catch (error) {
+//     errorMessage = error.message;
+//   } finally {
+//     isLoading = true;
+//   }
+//   if (isLoading) {
+//     console.log("loading");
+//   } else if (errorMessage) {
+//     console.log(`Error:`, errorMessage);
+//   } else if (products.length === 0) {
+//     console.log("no product found");
+//   } else {
+//     console.log("product loaded successfully ");
+//     products.forEach((product) => {
+//       console.log(product.title, product.price);
+//     });
+//   }
+// }
+// loadProduct();
+
+// async function searchProducts(searchTerm) {
+//   try {
+//     const response = await fetch(
+//       `https://dummyjson.com/products/search?q=${searchTerm}`
+//     );
+
+//     if (!response.ok) {
+//       throw new Error("Product search failed");
+//     }
+
+//     const data = await response.json();
+
+//     console.log(data.products);
+
+//   } catch (error) {
+//     console.log(error.message);
+//   }
+// }
+
+// searchProducts("laptop");
+// searchProducts("beauty");
+// searchProducts("watch");
+
+
+
+const searchParameters = new URLSearchParams({
+  q: "wireless headphones",
+  limit: "10"
+});
+
+const searchUrl = `https://dummyjson.com/products/search?${searchParameters}`;
+
+console.log(searchUrl);

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Store</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./js/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Mini Store</h1>
+      <form id="search-form">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search product..."
+        />
+        <button>Search</button>
+      </form>
+    </header>
+
+    <main>
+      <section class="products-section">
+        <div class="section-header">
+          <h2>Our Products</h2>
+
+          <select id="category-select" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+            <!-- dynamic category options will appear here -->
+             
+          </select>
+        </div>
+
+        <div id="products-container">
+          <!-- product will appear here -->
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
